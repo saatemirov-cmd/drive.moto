@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Магазин — демо</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">MyShop</div>
+      <nav class="main-nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#popular">Популярное</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="header-actions">
+        <button id="favBtn" class="icon-btn" title="Избранное">♡ <span id="favCount" class="badge">0</span></button>
+        <button id="cartBtn" class="icon-btn" title="Корзина">🛒 <span id="cartItems" class="badge">0</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-left">
+        <h1>Почувствуй скорость и экстрим</h1>
+        <p>Быстрые водные игрушки и аксессуары — удобно и быстро</p>
+        <button class="primary">Посмотреть каталог</button>
+      </div>
+      <div class="hero-right">
+        <img src="https://picsum.photos/600/300?random=1" alt="banner" />
+      </div>
+    </section>
+
+    <section id="categories" class="container categories">
+      <!-- categories injected by JS -->
+    </section>
+
+    <section id="catalog" class="container catalog">
+      <h2>Популярные товары</h2>
+      <div id="productsGrid" class="products-grid">
+        <!-- products injected by JS -->
+      </div>
+    </section>
+
+    <section id="promo" class="container promo">
+      <div class="promo-box">
+        <h3>Скидки до 70%</h3>
+        <p>Только сегодня на отдельные товары!</p>
+        <button class="primary">Посмотреть все</button>
+      </div>
+    </section>
+
+    <section id="popular" class="container popular">
+      <h2>С этим товаром часто берут</h2>
+      <div id="recommendGrid" class="products-grid small">
+        <!-- small recommendations -->
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <div>© 2025 MyShop</div>
+      <div>Контакты: info@example.com</div>
+    </div>
+  </footer>
+
+  <!-- Cart modal -->
+  <div id="cartModal" class="cart-modal" aria-hidden="true">
+    <div class="cart-panel">
+      <button id="closeCart" class="close">✕</button>
+      <h3>Корзина</h3>
+      <div id="cartContent" class="cart-content-list">
+        <!-- items -->
+      </div>
+      <div class="cart-summary">
+        <div>Итого: <span id="cartTotal">0</span> ₽</div>
+        <button id="checkout" class="primary">Оформить</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

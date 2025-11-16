@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Результат поиска</title>
+</head>
+<body>
+    <h2>Результат поиска:</h2>
+    <p id="out"></p>
+
+    <script>
+        let val = localStorage.getItem('searchValue')
+        document.getElementById('out').textContent = val ? val : 'Ничего не найдено'
+    </script>
+</body>
+</html>
